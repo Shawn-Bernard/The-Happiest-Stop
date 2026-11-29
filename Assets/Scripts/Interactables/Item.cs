@@ -1,11 +1,9 @@
 using UnityEngine;
 using UnityEngine.Events;
 
-[RequireComponent(typeof(AudioSource))]
 public class Item : Interactable,IItem, ISpawnable
 {
     [Header("Sound Related")]
-    [SerializeField] AudioSource audioSource;
     [SerializeField] AudioClip pickUpSound;
     [SerializeField] AudioClip dropSound;
     [Header("Removed from inventory Related")]
@@ -18,9 +16,12 @@ public class Item : Interactable,IItem, ISpawnable
     private Vector3 spawnRotation;
     protected IInventory inventory;
 
+    public AudioClip PickedUpAudio => pickUpSound;
+
+    public AudioClip DroppedAudio => dropSound;
+
     public override void Awake()
     {
-        audioSource = GetComponent<AudioSource>();
         SetStartPosition();
         base.Awake();
     }
@@ -38,14 +39,12 @@ public class Item : Interactable,IItem, ISpawnable
     public virtual void TakeItem()
     {
         if (inventory == null) return;
-        audioSource?.PlayOneShot(pickUpSound);
         inventory.AddItem(this);
     }
 
     public virtual void RemoveItem()
     {
         if (inventory == null) return;
-        audioSource?.PlayOneShot(dropSound);
         inventory.RemoveItem(this);
         if (resetOnRemove) ResetToSpawn();
     }

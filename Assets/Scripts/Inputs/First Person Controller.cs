@@ -89,13 +89,29 @@ public class FirstPersonController : MonoBehaviour,ISpawnable
     public void SwitchToWalk()
     {
         moveSpeed = walkSpeed;
-        //audioSource.clip = walkSound;
+        audioSource.clip = walkSound;
+        if (moveInput != Vector3.zero && !audioSource.isPlaying)
+        {
+            PlaySound();
+        }
+        else if (moveInput == Vector3.zero && audioSource.isPlaying)
+        {
+            StopSound();
+        }
     }
 
     public void SwitchToSprint()
     {
         moveSpeed = sprintSpeed;
-        //audioSource.clip = sprintSound;
+        audioSource.clip = sprintSound;
+        if (moveInput != Vector3.zero && !audioSource.isPlaying)
+        {
+            PlaySound();
+        }
+        else if (moveInput == Vector3.zero && audioSource.isPlaying)
+        {
+            StopSound();
+        }
     }
 
 
@@ -158,16 +174,17 @@ public class FirstPersonController : MonoBehaviour,ISpawnable
     {
         lookDirection = Vector2.zero;
         moveInput = Vector3.zero;
+        StopSound();
     }
 
     public void PlaySound()
     {
-        Debug.Log("play footstep sounds");
+        audioSource?.Play();
     }
 
     public void StopSound()
     {
-        Debug.Log("stop footstep sounds");
+        audioSource?.Stop();
     }
 
     private void OnEnable()

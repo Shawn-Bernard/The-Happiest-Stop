@@ -172,6 +172,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FirstPersonController
   playerInputs: {fileID: 11400000, guid: f6de444ac57a253458939618b37ece44, type: 2}
+  audioSource: {fileID: 0}
+  walkSound: {fileID: 8300000, guid: 567cdad81508a9f478fa9ee31494be6e, type: 3}
+  sprintSound: {fileID: 8300000, guid: a8bff216d3c893c4980c504b8e513251, type: 3}
   walkSpeed: 5
   sprintSpeed: 8
   characterController: {fileID: 5845268182017056415}
@@ -282,6 +285,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Inventory
   playerInputs: {fileID: 11400000, guid: f6de444ac57a253458939618b37ece44, type: 2}
+  inventoryAudio: {fileID: 0}
   sanityRestored: 1
   maxCharges: 5
   smokeCooldown: 1.5

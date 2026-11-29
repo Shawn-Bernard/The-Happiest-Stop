@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!82 &1535607307 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 8973248992739178575, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+  m_PrefabInstance: {fileID: 290215379775318021}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &290215379775318021
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -186,10 +191,6 @@ PrefabInstance:
     - target: {fileID: 597357495134283040, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
       propertyPath: m_fontColor32.rgba
       value: 4278190080
-      objectReference: {fileID: 0}
-    - target: {fileID: 759891240922277271, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
-      propertyPath: audioSource
-      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 890659324936456641, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
       propertyPath: m_IsActive
@@ -483,6 +484,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3915940289622861842, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: inventoryAudio
+      value: 
+      objectReference: {fileID: 1535607307}
     - target: {fileID: 4221421289442819816, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
       propertyPath: m_fontColor.b
       value: 0
@@ -660,6 +665,90 @@ PrefabInstance:
     - target: {fileID: 8214749380588988044, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
       propertyPath: m_text
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.size
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Stop
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: Play
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: Stop
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.AudioSource, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: UnityEngine.AudioSource, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: UnityEngine.AudioSource, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: highSanity.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: lowerSanity.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
+    - target: {fileID: 8294242955503245543, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
+      propertyPath: onEndSanity.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 8420078964581214833, guid: ded35db0bb54ec340a4c1cdd6badb099, type: 3}
       propertyPath: m_fontColor.b

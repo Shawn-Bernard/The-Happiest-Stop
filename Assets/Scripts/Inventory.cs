@@ -6,6 +6,7 @@ using UnityEngine.Events;
 public class Inventory : MonoBehaviour, IInventory
 {
     [SerializeField] private PlayerInputs playerInputs;
+    [SerializeField] private AudioSource inventoryAudio;
     [Header("Smoke related")]
     [Range(1f, 20f)]
     [SerializeField] private float sanityRestored = 10;
@@ -82,6 +83,7 @@ public class Inventory : MonoBehaviour, IInventory
         //Debug.Log("Item Added");
         if (!inventory.Contains(item)) inventory.Add(item);
         inventoryEvent.InventoryChanged();
+        inventoryAudio?.PlayOneShot(item.PickedUpAudio);
         //Debug.Log($"Item added {item.ToString()}");
     }
 
@@ -91,6 +93,7 @@ public class Inventory : MonoBehaviour, IInventory
         if (inventory.Contains(item)) inventory.Remove(item);
 
         inventoryEvent.InventoryChanged();
+        inventoryAudio?.PlayOneShot(item.DroppedAudio);
         //Debug.Log($"Item removed {item.ToString()}");
     }
 
