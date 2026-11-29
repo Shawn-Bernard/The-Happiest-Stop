@@ -163,15 +163,6 @@ public class FirstPersonController : MonoBehaviour,ISpawnable
     private void SetMoveInput(Vector2 input)
     {
         moveInput = input;
-
-        if (moveInput != Vector3.zero && !audioSource.isPlaying)
-        {
-            PlaySound();
-        }
-        else if (moveInput == Vector3.zero && audioSource.isPlaying)
-        {
-            StopSound();
-        }
     }
 
     private void SetLookInput(Vector2 lookInput)
@@ -188,13 +179,12 @@ public class FirstPersonController : MonoBehaviour,ISpawnable
 
     public void PlaySound()
     {
-        audioSource.time = Random.Range(0f, audioSource.clip.length);
-        audioSource.Play();
+        audioSource?.Play();
     }
 
     public void StopSound()
     {
-        audioSource.Stop();
+        audioSource?.Stop();
     }
 
     private void OnEnable()

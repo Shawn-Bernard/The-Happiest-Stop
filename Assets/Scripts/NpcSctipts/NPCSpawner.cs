@@ -7,6 +7,7 @@ public class NPCSpawner : MonoBehaviour
     public GameObject customerPrefab;
     public GameObject currentNPC;
     [SerializeField] private UnityEvent onNewCustomer;
+    [SerializeField] private UnityEvent onLastCustomerLeft;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -20,7 +21,7 @@ public class NPCSpawner : MonoBehaviour
     }
     public void StopSpawner()
     {
-        StopCoroutine(SpawnNpc());
+        StopAllCoroutines();
     }
     public void SpawnNewNPC()
     {
@@ -43,6 +44,12 @@ public class NPCSpawner : MonoBehaviour
             yield return new WaitForSeconds(Random.Range(1, 3));
             SpawnNewNPC();
         }
+    }
+
+    public void LastCustomerLeft()
+    {
+        onLastCustomerLeft?.Invoke();
+        StopSpawner();
     }
 
     // Update is called once per frame

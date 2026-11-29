@@ -8,6 +8,7 @@ public class HoldInteractable : MonoBehaviour, IHoldInteractable, IInteractable
     [SerializeField] protected float holdTime;
 
     [SerializeField] protected UnityEvent onHoldCompleted;
+    [SerializeField] protected UnityEvent onHoldFailed;
 
     private Coroutine holdCoroutine;
 
@@ -41,9 +42,10 @@ public class HoldInteractable : MonoBehaviour, IHoldInteractable, IInteractable
     public void HoldInteractFailed()
     {
         if (holdCoroutine == null) return;
-        Debug.Log("Hold Stopped");
+        //Debug.Log("Hold Stopped");
         StopCoroutine(holdCoroutine);
         holdCoroutine = null;
+        onHoldFailed?.Invoke();
     }
 
     private IEnumerator HoldInteract()
