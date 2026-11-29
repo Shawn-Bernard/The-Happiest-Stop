@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 3924640247296773818}
   - component: {fileID: 977880272265729806}
   m_Layer: 0
-  m_Name: Cube.002
+  m_Name: FrontDoorB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -126,7 +126,7 @@ GameObject:
   - component: {fileID: 3598872159403752695}
   - component: {fileID: 8069321359111432635}
   m_Layer: 0
-  m_Name: Plane
+  m_Name: Ceiling
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -239,7 +239,7 @@ GameObject:
   - component: {fileID: 563101043034601960}
   - component: {fileID: 2254276261643825088}
   m_Layer: 0
-  m_Name: Cube.005
+  m_Name: WindowB
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -352,7 +352,7 @@ GameObject:
   - component: {fileID: 2738553861087961580}
   - component: {fileID: 3535010712192432508}
   m_Layer: 0
-  m_Name: Cube
+  m_Name: Buildng
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -465,7 +465,7 @@ GameObject:
   - component: {fileID: 5490146568327251984}
   - component: {fileID: 6878373586315461553}
   m_Layer: 0
-  m_Name: Cube.008
+  m_Name: BackDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -579,7 +579,7 @@ GameObject:
   - component: {fileID: 2199184261801451460}
   - component: {fileID: 6725619002303472837}
   m_Layer: 0
-  m_Name: Cube.003
+  m_Name: BathroomDoor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -693,7 +693,7 @@ GameObject:
   - component: {fileID: 944399655258695082}
   - component: {fileID: 4553748882962068628}
   m_Layer: 0
-  m_Name: Cube.004
+  m_Name: WindowA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -846,7 +846,7 @@ GameObject:
   - component: {fileID: 6852937407977137895}
   - component: {fileID: 2880013683869176673}
   m_Layer: 0
-  m_Name: Cube.006
+  m_Name: Floor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -959,7 +959,7 @@ GameObject:
   - component: {fileID: 947812639467425190}
   - component: {fileID: 5886226178344661013}
   m_Layer: 0
-  m_Name: Cube.009
+  m_Name: BackDoorHandle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1072,7 +1072,7 @@ GameObject:
   - component: {fileID: 4168449351115451164}
   - component: {fileID: 2523787705769147361}
   m_Layer: 0
-  m_Name: Cube.007
+  m_Name: BathroomHandle
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1185,7 +1185,7 @@ GameObject:
   - component: {fileID: 6749821811119346582}
   - component: {fileID: 2328471187929182497}
   m_Layer: 0
-  m_Name: Cube.001
+  m_Name: FrontDoorA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
