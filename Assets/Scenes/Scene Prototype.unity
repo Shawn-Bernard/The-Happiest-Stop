@@ -5999,6 +5999,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf (4)
@@ -18134,6 +18138,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf (5)
