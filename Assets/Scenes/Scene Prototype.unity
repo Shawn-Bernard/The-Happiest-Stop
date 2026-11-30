@@ -20941,6 +20941,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 563101043034601960, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
+    - target: {fileID: 944399655258695082, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
+    - target: {fileID: 947812639467425190, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
     - target: {fileID: 2000621986025029447, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_Name
       value: Building
@@ -20957,6 +20969,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2199184261801451460, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
     - target: {fileID: 2328471187929182497, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -20968,7 +20984,7 @@ PrefabInstance:
     - target: {fileID: 2738553861087961580, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 2d2f3f21446d9b14188ee2f9e52d1be9, type: 2}
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
     - target: {fileID: 2906856217003807261, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_Name
       value: THS_GasStaton
@@ -20977,10 +20993,18 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3924640247296773818, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
     - target: {fileID: 4065652952464473885, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4168449351115451164, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
     - target: {fileID: 4255551847510355704, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -21001,6 +21025,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 1.251771
       objectReference: {fileID: 0}
+    - target: {fileID: 5490146568327251984, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
     - target: {fileID: 5576864710373509804, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_Name
       value: FrontDoorA
@@ -21021,6 +21049,14 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6749821811119346582, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe41b2e4edb4c124dbd02bc3b42170c6, type: 2}
+    - target: {fileID: 6852937407977137895, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: a5708f7646b556e41b17e8ca1771d601, type: 2}
     - target: {fileID: 6878373586315461553, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       propertyPath: m_Enabled
       value: 0
