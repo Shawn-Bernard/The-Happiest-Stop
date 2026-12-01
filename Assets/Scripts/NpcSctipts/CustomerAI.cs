@@ -33,9 +33,9 @@ public class CustomerAI : MonoBehaviour
     public bool fallowing;
     public GameObject killArea;
     public MeshRenderer body;
-    public MeshFilter originalBody;
+    public Mesh originalBody;
     public Material originalTexture;
-    public MeshFilter monsterBody;
+    public Mesh monsterBody;
     public Material monsterTexture;
     public state currentState { get; private set; }
     public state previousState {  get; private set; }
@@ -52,7 +52,7 @@ public class CustomerAI : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        originalBody = body.GetComponent<MeshFilter>();
+        originalBody = body.GetComponent<MeshFilter>().mesh;
         originalTexture = body.GetComponent<Renderer>().material;
         turnToMonster += TurnIntoMonster;
         returnToNormal += ReturnToNormal;
@@ -123,7 +123,7 @@ public class CustomerAI : MonoBehaviour
         audioSource.clip = monsterWalkingSound;
         onMonsterState?.Invoke();
         body.GetComponent<Renderer>().material = monsterTexture;
-        body.GetComponent<MeshFilter>().mesh = monsterBody.mesh;
+        body.GetComponent<MeshFilter>().mesh = monsterBody;
         Setstate(state.fallowPlayer);
     }
     public void ReturnToNormal()
@@ -131,7 +131,7 @@ public class CustomerAI : MonoBehaviour
         if(currentState == state.fallowPlayer)
         {
             body.GetComponent<Renderer>().material = originalTexture;
-            body.GetComponent<MeshFilter>().mesh = originalBody.mesh;
+            body.GetComponent<MeshFilter>().mesh = originalBody;
             audioSource.clip = walkSound;
             Setstate(previousState);
             fallowing = false;

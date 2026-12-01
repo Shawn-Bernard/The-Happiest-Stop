@@ -401,11 +401,11 @@ PrefabInstance:
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: monsterBody
       value: 
-      objectReference: {fileID: 3110807164047245880}
+      objectReference: {fileID: 0}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: originalBody
       value: 
-      objectReference: {fileID: 3110807164047245880}
+      objectReference: {fileID: 0}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: monsterTexture
       value: 
@@ -579,11 +579,6 @@ PrefabInstance:
 --- !u!23 &923020132863063794 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: 7752223993193315007, guid: 8a9e7f4956a568e4abc543d4282c8cbc, type: 3}
-  m_PrefabInstance: {fileID: 7447360925093989453}
-  m_PrefabAsset: {fileID: 0}
---- !u!33 &3110807164047245880 stripped
-MeshFilter:
-  m_CorrespondingSourceObject: {fileID: 5508353075315527285, guid: 8a9e7f4956a568e4abc543d4282c8cbc, type: 3}
   m_PrefabInstance: {fileID: 7447360925093989453}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &5736066659715087922 stripped
