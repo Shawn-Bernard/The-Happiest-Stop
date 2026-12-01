@@ -32,6 +32,11 @@ public class CustomerAI : MonoBehaviour
     [SerializeField] private UnityEvent onMonsterState;
     public bool fallowing;
     public GameObject killArea;
+    public MeshRenderer body;
+    public Mesh originalBody;
+    public Material originalTexture;
+    public Mesh monsterBody;
+    public Material monsterTexture;
     public state currentState { get; private set; }
     public state previousState {  get; private set; }
     public enum state
@@ -47,6 +52,8 @@ public class CustomerAI : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        originalBody = body.GetComponent<MeshFilter>().mesh;
+        originalTexture = body.GetComponent<Renderer>().material;
         turnToMonster += TurnIntoMonster;
         returnToNormal += ReturnToNormal;
         killArea.SetActive(false);
@@ -115,12 +122,16 @@ public class CustomerAI : MonoBehaviour
     {
         audioSource.clip = monsterWalkingSound;
         onMonsterState?.Invoke();
+        body.GetComponent<Renderer>().material = monsterTexture;
+        body.GetComponent<MeshFilter>().mesh = monsterBody;
         Setstate(state.fallowPlayer);
     }
     public void ReturnToNormal()
     {
         if(currentState == state.fallowPlayer)
         {
+            body.GetComponent<Renderer>().material = originalTexture;
+            body.GetComponent<MeshFilter>().mesh = originalBody;
             audioSource.clip = walkSound;
             Setstate(previousState);
             fallowing = false;

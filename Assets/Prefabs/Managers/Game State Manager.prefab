@@ -492,6 +492,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 095a45808cc48c945bf25ab1d41d673c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameStateManager
+  gameStateEvent: {fileID: 11400000, guid: d3d7628b5fae25f4282ba15348756bd0, type: 2}
   mainMenuState: {fileID: 7535757492207165257}
   gameplayState: {fileID: 2021152220254922974}
   pauseState: {fileID: 4422460692565046658}

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class GameStateManager : MonoBehaviour
 {
+    [SerializeField] private GameStateEvent gameStateEvent;
     [SerializeField] private GameState mainMenuState;
     [SerializeField] private GameState gameplayState;
     [SerializeField] private GameState pauseState;
@@ -88,5 +89,28 @@ public class GameStateManager : MonoBehaviour
     }
 
     #endregion
-    
+
+    private void OnEnable()
+    {
+        gameStateEvent.onSwitchToMenu += SwitchToMenu;
+        gameStateEvent.onSwitchToGameplay += SwitchToGameplay;
+        gameStateEvent.onSwitchToPause += SwitchToPause;
+        gameStateEvent.onSwitchToOptions += SwitchToOptions;
+        gameStateEvent.onSwitchToGameOver += SwitchToGameOver;
+        gameStateEvent.onSwitchToWinner += SwitchToWinner;
+        gameStateEvent.onSwitchToLastState += SwitchToLastState;
+        gameStateEvent.onRecallState += RecallState;
+    }
+
+    private void OnDisable()
+    {
+        gameStateEvent.onSwitchToMenu -= SwitchToMenu;
+        gameStateEvent.onSwitchToGameplay -= SwitchToGameplay;
+        gameStateEvent.onSwitchToPause -= SwitchToPause;
+        gameStateEvent.onSwitchToOptions -= SwitchToOptions;
+        gameStateEvent.onSwitchToGameOver -= SwitchToGameOver;
+        gameStateEvent.onSwitchToWinner -= SwitchToWinner;
+        gameStateEvent.onSwitchToLastState -= SwitchToLastState;
+        gameStateEvent.onRecallState -= RecallState;
+    }
 }

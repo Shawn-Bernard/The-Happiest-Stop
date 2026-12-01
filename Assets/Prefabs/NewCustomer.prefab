@@ -147,6 +147,9 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+  onHoldFailed:
+    m_PersistentCalls:
+      m_Calls: []
   activeOnStart: 0
   onInteract:
     m_PersistentCalls:
@@ -384,6 +387,10 @@ PrefabInstance:
       value: Customer
       objectReference: {fileID: 0}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: body
+      value: 
+      objectReference: {fileID: 923020132863063794}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: walkSound
       value: 
       objectReference: {fileID: 8300000, guid: 567cdad81508a9f478fa9ee31494be6e, type: 3}
@@ -391,6 +398,22 @@ PrefabInstance:
       propertyPath: audioSource
       value: 
       objectReference: {fileID: 1861030342395794970}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: monsterBody
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: originalBody
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: monsterTexture
+      value: 
+      objectReference: {fileID: 2100000, guid: df2821a50c3d0be4996ac76fec6db08f, type: 2}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: originalTexture
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: monsterWalkingSound
       value: 
@@ -553,6 +576,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8a9e7f4956a568e4abc543d4282c8cbc, type: 3}
+--- !u!23 &923020132863063794 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 7752223993193315007, guid: 8a9e7f4956a568e4abc543d4282c8cbc, type: 3}
+  m_PrefabInstance: {fileID: 7447360925093989453}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5736066659715087922 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2936572845919924863, guid: 8a9e7f4956a568e4abc543d4282c8cbc, type: 3}
