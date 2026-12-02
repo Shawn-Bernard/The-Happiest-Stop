@@ -20,7 +20,7 @@ Material:
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_Name: Shader Graphs_StandardLightingTest
+  m_Name: SHADERTEST
   m_Shader: {fileID: -6465566751694194690, guid: 8f3e8632a4d54814ebbdddddf5e34dca, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
