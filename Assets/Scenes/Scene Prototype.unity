@@ -8511,7 +8511,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 46328fd8e950cc443abf4493a1b70b78, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  customerPrefab: {fileID: 8910457607255449495, guid: 4d7c8fc211ddde8499909dcb133fa966, type: 3}
+  customerPrefabA: {fileID: 8910457607255449495, guid: 4d7c8fc211ddde8499909dcb133fa966, type: 3}
+  customerPrefabB: {fileID: 8910457607255449495, guid: 4d7c8fc211ddde8499909dcb133fa966, type: 3}
+  customerPrefabC: {fileID: 8910457607255449495, guid: 4d7c8fc211ddde8499909dcb133fa966, type: 3}
   currentNPC: {fileID: 0}
   onNewCustomer:
     m_PersistentCalls:
