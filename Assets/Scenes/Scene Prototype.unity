@@ -318,6 +318,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 8810fb4651c6b6c4d880407723bd3c09, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 3f8c50d8e2e1bfb4eba84aa3c027216b, type: 2}
     - target: {fileID: 919132149155446097, guid: 8810fb4651c6b6c4d880407723bd3c09, type: 3}
       propertyPath: m_Name
       value: chocolatebar
@@ -395,7 +399,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: dad9cffa315042c45a2eda200eb29003, type: 2}
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf (1)
@@ -502,7 +506,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: df2821a50c3d0be4996ac76fec6db08f, type: 2}
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf (3)
@@ -2005,6 +2009,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf (6)
@@ -2131,7 +2139,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: d24a2c2acbafc794a95bc163b2da89bc, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2748,6 +2756,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 9041ddbc169017742a7a31a3b97a6b29, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8afa951f33d823c46b2eecbe97e1ee33, type: 2}
     - target: {fileID: 919132149155446097, guid: 9041ddbc169017742a7a31a3b97a6b29, type: 3}
       propertyPath: m_Name
       value: mirror
@@ -3442,6 +3454,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 12dc586be5469754a979c9d76c91f99b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe70e0e841c0fed4798f1ee23e5538ea, type: 2}
     - target: {fileID: 919132149155446097, guid: 12dc586be5469754a979c9d76c91f99b, type: 3}
       propertyPath: m_Name
       value: dumpster
@@ -4252,7 +4268,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: dad9cffa315042c45a2eda200eb29003, type: 2}
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf
@@ -4378,7 +4394,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 3f8c50d8e2e1bfb4eba84aa3c027216b, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5070,6 +5086,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 8f020fb108bbe074c8d1e15135e2ad10, type: 2}
     - target: {fileID: 919132149155446097, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
       propertyPath: m_Name
       value: chips
@@ -5525,7 +5545,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: df2821a50c3d0be4996ac76fec6db08f, type: 2}
+      objectReference: {fileID: 2100000, guid: 16b0aa8b441013f46940c9b09b4f84b6, type: 2}
     - target: {fileID: 919132149155446097, guid: 4c5cac3316478284496f2a02c4afad5c, type: 3}
       propertyPath: m_Name
       value: shelf (2)
@@ -5629,6 +5649,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 3f92f9c68278aed49b8d916a6b886534, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: dda2b3715c1aa484e87ad6d39ee7d43e, type: 2}
     - target: {fileID: 919132149155446097, guid: 3f92f9c68278aed49b8d916a6b886534, type: 3}
       propertyPath: m_Name
       value: broom
@@ -7495,7 +7519,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 283572d60d678fe44b9b150b5ef54399, type: 2}
+  - {fileID: 2100000, guid: 99cecb4321860fd48a64dee9840138d1, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -8174,7 +8198,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: 5f723e5cdf426254487bd703fd8a9a53, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 283572d60d678fe44b9b150b5ef54399, type: 2}
+      objectReference: {fileID: 2100000, guid: 443dccb1f38a9c04c8e286f51b4ba759, type: 2}
     - target: {fileID: 919132149155446097, guid: 5f723e5cdf426254487bd703fd8a9a53, type: 3}
       propertyPath: m_Name
       value: toilet
@@ -8270,6 +8294,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: be95d0799ea64e74ab4dbe241b2e6902, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 99cecb4321860fd48a64dee9840138d1, type: 2}
     - target: {fileID: 919132149155446097, guid: be95d0799ea64e74ab4dbe241b2e6902, type: 3}
       propertyPath: m_Name
       value: cleaningproduct
@@ -9927,6 +9955,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 727959f1aba2397469e54768656a1085, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 474d92219d8c55842958f1697bcd7ef8, type: 2}
     - target: {fileID: 919132149155446097, guid: 727959f1aba2397469e54768656a1085, type: 3}
       propertyPath: m_Name
       value: sink
@@ -11695,7 +11727,7 @@ PrefabInstance:
     - target: {fileID: -7511558181221131132, guid: d7f2b357c83623745a49f0fb1b8b5896, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
-      objectReference: {fileID: 2100000, guid: 0c9aa506f78d84445b5cdcb9d1837f46, type: 2}
+      objectReference: {fileID: 2100000, guid: 71aef48bc76f7bb478cec97cfd6c4930, type: 2}
     - target: {fileID: 919132149155446097, guid: d7f2b357c83623745a49f0fb1b8b5896, type: 3}
       propertyPath: m_Name
       value: generator
@@ -12126,7 +12158,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: ccb47a7b64c018843872aeb5a38dbacc, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -12960,6 +12992,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: c65d3f520bf8f164a9d26da0f9908a59, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: cfa817673da98684587482fb1f817b3c, type: 2}
     - target: {fileID: 919132149155446097, guid: c65d3f520bf8f164a9d26da0f9908a59, type: 3}
       propertyPath: m_Name
       value: popcan
@@ -13575,6 +13611,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 12dc586be5469754a979c9d76c91f99b, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fe70e0e841c0fed4798f1ee23e5538ea, type: 2}
     - target: {fileID: 919132149155446097, guid: 12dc586be5469754a979c9d76c91f99b, type: 3}
       propertyPath: m_Name
       value: dumpster (1)
@@ -14462,6 +14502,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: ff8dddf7ab4bc2c4daf6334981dac5d1, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e24f3fb1238be5f41b5971e91ebbe3bc, type: 2}
     - target: {fileID: 919132149155446097, guid: ff8dddf7ab4bc2c4daf6334981dac5d1, type: 3}
       propertyPath: m_Name
       value: toiletpaper
@@ -14904,6 +14948,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 7997152326e9ed2489eca8b246abd5ad, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b4483235661302d4db5f5f2e3b20af31, type: 2}
     - target: {fileID: 919132149155446097, guid: 7997152326e9ed2489eca8b246abd5ad, type: 3}
       propertyPath: m_Name
       value: street_light
@@ -15351,7 +15399,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 8f020fb108bbe074c8d1e15135e2ad10, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15775,7 +15823,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: cfa817673da98684587482fb1f817b3c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -16688,6 +16736,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 1fd4e161c09f062479a8f637ba52b8fb, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: ccb47a7b64c018843872aeb5a38dbacc, type: 2}
     - target: {fileID: 919132149155446097, guid: 1fd4e161c09f062479a8f637ba52b8fb, type: 3}
       propertyPath: m_Name
       value: bottle
@@ -17128,6 +17180,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: cigarettes
       objectReference: {fileID: 0}
+    - target: {fileID: 4044686952200788203, guid: 6bb3ae4c791ce8b44b3c894e18d4e3cc, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2af97a5e7cb6bbe4b99eaba0f38e7890, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -17875,6 +17931,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: f6034180677a707479a988f7f3513ee9, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: d24a2c2acbafc794a95bc163b2da89bc, type: 2}
     - target: {fileID: 919132149155446097, guid: f6034180677a707479a988f7f3513ee9, type: 3}
       propertyPath: m_Name
       value: soupcan
