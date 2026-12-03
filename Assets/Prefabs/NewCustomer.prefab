@@ -597,7 +597,7 @@ PrefabInstance:
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: monsterBody
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: -6490385116150418309, guid: d7f2b357c83623745a49f0fb1b8b5896, type: 3}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: originalBody
       value: 
