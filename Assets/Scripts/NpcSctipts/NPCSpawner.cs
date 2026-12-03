@@ -4,7 +4,9 @@ using System.Collections.Generic;
 using UnityEngine.Events;
 public class NPCSpawner : MonoBehaviour
 {
-    public GameObject customerPrefab;
+    public GameObject customerPrefabA;
+    public GameObject customerPrefabB;
+    public GameObject customerPrefabC;
     public GameObject currentNPC;
     [SerializeField] private UnityEvent onNewCustomer;
     [SerializeField] private UnityEvent onLastCustomerLeft;
@@ -27,7 +29,20 @@ public class NPCSpawner : MonoBehaviour
     {
         if (currentNPC == null)
         {
-            currentNPC = Instantiate(customerPrefab, gameObject.transform);
+            int selected = Random.Range(1,3);
+            if (selected == 1)
+            {
+                currentNPC = Instantiate(customerPrefabA, gameObject.transform);
+            }
+            else if (selected == 2)
+            {
+                currentNPC = Instantiate(customerPrefabB, gameObject.transform);
+            }
+            else if (selected == 3)
+            {
+                currentNPC = Instantiate(customerPrefabC, gameObject.transform);
+            }
+
             onNewCustomer?.Invoke();
             Debug.Log("new customer");
         }
