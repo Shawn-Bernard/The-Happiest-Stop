@@ -32,11 +32,13 @@ public class CustomerAI : MonoBehaviour
     [SerializeField] private UnityEvent onMonsterState;
     public bool fallowing;
     public GameObject killArea;
-    public MeshRenderer body;
+    public SkinnedMeshRenderer body;
     public Mesh originalBody;
     public Material originalTexture;
     public Mesh monsterBody;
     public Material monsterTexture;
+    int isMovingHash = Animator.StringToHash("isMoving");
+    public Animator animator;
     public state currentState { get; private set; }
     public state previousState {  get; private set; }
     public enum state
@@ -52,8 +54,9 @@ public class CustomerAI : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        originalBody = body.GetComponent<MeshFilter>().mesh;
-        originalTexture = body.GetComponent<Renderer>().material;
+        animator.SetBool(isMovingHash, true);
+        originalBody = body.sharedMesh;
+        originalTexture = body.sharedMaterial;
         turnToMonster += TurnIntoMonster;
         returnToNormal += ReturnToNormal;
         killArea.SetActive(false);
@@ -101,6 +104,7 @@ public class CustomerAI : MonoBehaviour
                 }
             case state.exitStore:
                 {
+                    animator.SetBool(isMovingHash, true);
                     agent.SetDestination(master.spawnNode.transform.position); break;
                 }
             case state.wanderStore:
@@ -109,6 +113,7 @@ public class CustomerAI : MonoBehaviour
                 }
             case state.fallowPlayer:
                 {
+                    animator.SetBool(isMovingHash, true);
                     fallowing = true;
                     killArea.SetActive(true);break;
                 }

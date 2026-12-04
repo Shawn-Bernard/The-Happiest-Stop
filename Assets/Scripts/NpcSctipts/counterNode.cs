@@ -9,7 +9,10 @@ public class counterNode : MonoBehaviour
     [SerializeField] private TasksEvent tasksEvent;
     [SerializeField] private AudioSource registerSource;
     [SerializeField] private AudioClip checkoutClip;
+    private Animator animator;
     private GameObject customer;
+    int isMovingHash = Animator.StringToHash("isMoving");
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -22,6 +25,8 @@ public class counterNode : MonoBehaviour
             CustomerAI customerAi = other.GetComponent<CustomerAI>();
             if (customerAi.currentState == CustomerAI.state.waitAtCounter)
             {
+                animator = other.GetComponentInChildren<Animator>();
+                animator.SetBool(isMovingHash, false);
                 Debug.Log("entered");
                 if (other.gameObject.GetComponentInChildren<Task>())
                 {
