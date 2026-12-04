@@ -23872,16 +23872,16 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
+  MinDistance: 4
+  MaxDistance: 17
   Pan2D: 0
-  rolloffMode: 2
+  rolloffMode: 0
   BypassEffects: 0
   BypassListenerEffects: 0
   BypassReverbZones: 0
@@ -32128,6 +32128,104 @@ Transform:
   - {fileID: 1069911474}
   - {fileID: 1882796277}
   m_Father: {fileID: 1816337370}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1051263870
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1051263873}
+  - component: {fileID: 1051263872}
+  - component: {fileID: 1051263871}
+  m_Layer: 0
+  m_Name: Enviroment sound Trigger
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1051263871
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1051263870}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ab0b50ffd4cca344f8fe7180ebbbcced, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerTrigger
+  onEnter:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2003151433}
+        m_TargetAssemblyTypeName: SoundGroup, Assembly-CSharp
+        m_MethodName: FadeOut
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  IgnoreEnter: 0
+  onExit:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2003151433}
+        m_TargetAssemblyTypeName: SoundGroup, Assembly-CSharp
+        m_MethodName: FadeIn
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  IgnoreExit: 0
+--- !u!65 &1051263872
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1051263870}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!4 &1051263873
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1051263870}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.294109, y: 1.99, z: 1.11}
+  m_LocalScale: {x: 12.353049, y: 4.8593, z: 22.165638}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1052961530
 PrefabInstance:
@@ -50939,6 +51037,8 @@ MonoBehaviour:
   useRandomPitch: 1
   maxPitch: 1
   minPitch: 0.8
+  fadeOutDuration: 0.5
+  fadeInDuration: 0.5
 --- !u!1001 &1784978019
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -53504,8 +53604,8 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 18
-  MaxDistance: 30
+  MinDistance: 4
+  MaxDistance: 17
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -53555,7 +53655,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.2777778
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -54023,8 +54123,8 @@ AudioSource:
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 18
-  MaxDistance: 30
+  MinDistance: 4
+  MaxDistance: 17
   Pan2D: 0
   rolloffMode: 0
   BypassEffects: 0
@@ -54074,7 +54174,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.2777778
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -58571,10 +58671,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SoundGroup
   usingVolume: 1
-  volume: 0.6
+  volume: 0.5
   usingDistance: 1
-  minDistance: 18
-  maxDistance: 30
+  minDistance: 2.5
+  maxDistance: 17
   usingClipPool: 1
   clipPool:
   - {fileID: 8300000, guid: 8609b895316a3874991f3b321576ad0e, type: 3}
@@ -58582,6 +58682,8 @@ MonoBehaviour:
   useRandomPitch: 1
   maxPitch: 1
   minPitch: 0.7
+  fadeOutDuration: 0.5
+  fadeInDuration: 0.5
 --- !u!1001 &2008955775
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -63195,3 +63297,4 @@ SceneRoots:
   - {fileID: 1378639044}
   - {fileID: 890699675}
   - {fileID: 2003151432}
+  - {fileID: 1051263873}

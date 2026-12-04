@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -25,6 +26,11 @@ public class SoundGroup : MonoBehaviour
     [SerializeField] private float maxPitch;
     [Range(-3f, 3f)]
     [SerializeField] private float minPitch;
+
+    [Header("Fade Related")]
+    [SerializeField] private float fadeOutDuration = .5f;
+    [SerializeField] private float fadeInDuration = .5f;
+    private Coroutine fadeCoroutine;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -74,14 +80,49 @@ public class SoundGroup : MonoBehaviour
         return clipPool[Random.Range(0, clipPool.Length)];
     }
 
-    private void OnEnable()
+    public void FadeOut()
     {
-        //StartAudio();
+        if (fadeCoroutine != null) StopCoroutine(fadeCoroutine);
+
+        fadeCoroutine = StartCoroutine(Fade(fadeOutDuration, 0));
     }
 
-    private void OnDisable()
+    public void FadeIn()
     {
+        if (fadeCoroutine != null) StopCoroutine(fadeCoroutine);
 
+        foreach (AudioSource source in sources)
+        {
+            if (!source.isPlaying)
+                source.Play();
+        }
+
+        fadeCoroutine = StartCoroutine(Fade(fadeInDuration, volume));
+    }
+
+    private IEnumerator Fade(float fadeTime, float targetVolume)
+    {
+        while (sources.Any(source => Mathf.Abs(source.volume - targetVolume) > 0.001f))
+        {
+            foreach (AudioSource source in sources)
+            {
+                source.volume = Mathf.MoveTowards(
+                    source.volume,
+                    targetVolume,
+                    Time.deltaTime / fadeTime
+                );
+            }
+
+            yield return null;
+        }
+
+        foreach (AudioSource source in sources)
+            source.volume = targetVolume;
+
+        if (targetVolume == 0)
+            StopAudio();
+
+        fadeCoroutine = null;
     }
 
     private void OnValidate()
