@@ -127,16 +127,16 @@ public class CustomerAI : MonoBehaviour
     {
         audioSource.clip = monsterWalkingSound;
         onMonsterState?.Invoke();
-        body.GetComponent<Renderer>().material = monsterTexture;
-        body.GetComponent<MeshFilter>().mesh = monsterBody;
+        body.sharedMaterial = monsterTexture;
+        body.sharedMesh = monsterBody;
         Setstate(state.fallowPlayer);
     }
     public void ReturnToNormal()
     {
         if(currentState == state.fallowPlayer)
         {
-            body.GetComponent<Renderer>().material = originalTexture;
-            body.GetComponent<MeshFilter>().mesh = originalBody;
+            body.sharedMaterial = originalTexture;
+            body.sharedMesh = originalBody;
             audioSource.clip = walkSound;
             Setstate(previousState);
             fallowing = false;
