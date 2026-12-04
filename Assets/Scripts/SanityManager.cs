@@ -92,6 +92,7 @@ public class SanityManager : MonoBehaviour
     void Update()
     {
         if (!isActive) return;
+        currentSanity = Mathf.Clamp(currentSanity, 0f, maxSanity);
         currentSanity -= sanityDrainMultiplier * Time.deltaTime;
         sanityEvent.SanityChange(currentSanity);
     }

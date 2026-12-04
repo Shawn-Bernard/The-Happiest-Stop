@@ -54,7 +54,7 @@ public class CustomerAI : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        animator.SetBool(isMovingHash, true);
+        animator = GetComponentInChildren<Animator>();
         originalBody = body.sharedMesh;
         originalTexture = body.sharedMaterial;
         turnToMonster += TurnIntoMonster;
@@ -99,12 +99,10 @@ public class CustomerAI : MonoBehaviour
                 }
             case state.waitAtCounter:
                 {
-                    sanityDrainAnnoyingAura.SetActive(true);
                     agent.SetDestination(master.counterNode.transform.position); break;
                 }
             case state.exitStore:
                 {
-                    animator.SetBool(isMovingHash, true);
                     agent.SetDestination(master.spawnNode.transform.position); break;
                 }
             case state.wanderStore:
@@ -113,7 +111,6 @@ public class CustomerAI : MonoBehaviour
                 }
             case state.fallowPlayer:
                 {
-                    animator.SetBool(isMovingHash, true);
                     fallowing = true;
                     killArea.SetActive(true);break;
                 }
