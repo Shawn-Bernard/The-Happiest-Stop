@@ -25,8 +25,8 @@ public class counterNode : MonoBehaviour
             CustomerAI customerAi = other.GetComponent<CustomerAI>();
             if (customerAi.currentState == CustomerAI.state.waitAtCounter)
             {
-                animator = other.GetComponentInChildren<Animator>();
-                animator.SetBool(isMovingHash, false);
+                //animator = other.GetComponentInChildren<Animator>();
+                //animator.SetBool(isMovingHash, false);
                 Debug.Log("entered");
                 if (other.gameObject.GetComponentInChildren<Task>())
                 {

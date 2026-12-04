@@ -178,6 +178,8 @@ public class CustomerAI : MonoBehaviour
         }
     }
 
+    private bool isMoving;
+
     // Update is called once per frame
     void Update()
     {
@@ -187,6 +189,19 @@ public class CustomerAI : MonoBehaviour
         }
 
         HandleAudio();
+
+        if (agent.velocity.sqrMagnitude > 0.1f)
+        {
+            if (isMoving) return;
+            animator.SetBool(isMovingHash, true);
+            isMoving = true;
+        }
+        else
+        {
+            if (!isMoving) return;
+            animator.SetBool(isMovingHash, false);
+            isMoving = false;
+        }
     }
     private void HandleAudio()
     {
