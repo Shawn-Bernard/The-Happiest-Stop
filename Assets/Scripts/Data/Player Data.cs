@@ -38,10 +38,10 @@ public class PlayerData : ScriptableObject
     {
         PlayerPrefs.SetFloat("Sensitivity", sensitivity);
 
-        if (useCameraSmoothing) PlayerPrefs.SetInt("CameraSmoothing", 1);
+        if (useCameraSmoothing) PlayerPrefs.SetInt("Camera Smoothing", 1);
         else PlayerPrefs.SetInt("CameraSmoothing", 0);
 
-        PlayerPrefs.SetFloat("SmoothingSensitivity", smoothingSensitivity);
+        PlayerPrefs.SetFloat("Smoothing Sensitivity", smoothingSensitivity);
 
         PlayerPrefs.Save();
     }
@@ -50,13 +50,13 @@ public class PlayerData : ScriptableObject
     {
         sensitivity = PlayerPrefs.GetFloat("Sensitivity", sensitivity);
 
-        int cameraSmoothing = PlayerPrefs.GetInt("CameraSmoothing");
+        int cameraSmoothing = PlayerPrefs.GetInt("Camera Smoothing");
 
         if (PlayerPrefs.HasKey("CameraSmoothing"))
         {
             useCameraSmoothing = cameraSmoothing == 1;
         }
 
-        smoothingSensitivity = PlayerPrefs.GetFloat("SmoothingSensitivity", smoothingSensitivity);
+        smoothingSensitivity = PlayerPrefs.GetFloat("Smoothing Sensitivity", smoothingSensitivity);
     }
 }

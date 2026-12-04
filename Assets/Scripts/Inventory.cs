@@ -8,7 +8,7 @@ public class Inventory : MonoBehaviour, IInventory
     [SerializeField] private PlayerInputs playerInputs;
     [SerializeField] private AudioSource inventoryAudio;
     [Header("Smoke related")]
-    [Range(1f, 20f)]
+    [Range(1f, 30f)]
     [SerializeField] private float sanityRestored = 10;
     [SerializeField] private int maxCharges = 5;
     [SerializeField] private float smokeCooldown = 1f;

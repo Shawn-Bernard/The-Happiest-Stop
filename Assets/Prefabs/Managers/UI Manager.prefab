@@ -800,6 +800,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioSlider
   slider: {fileID: 6593721091982215221}
   sliderString: Music Volume
+  savedValue: Music
   stringText: {fileID: 6504203271583850902}
 --- !u!1 &706151932656979324
 GameObject:
@@ -919,6 +920,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioSlider
   slider: {fileID: 6232689790401380448}
   sliderString: Smoothing Sensitivity
+  savedValue: Smoothing Sensitivity
   stringText: {fileID: 1355766921318481748}
 --- !u!1 &719218229488101533
 GameObject:
@@ -1982,6 +1984,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioSlider
   slider: {fileID: 5780063231992405059}
   sliderString: Sensitivity
+  savedValue: Sensitivity
   stringText: {fileID: 4789702334984050357}
 --- !u!1 &1289779016679903458
 GameObject:
@@ -4342,6 +4345,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioSlider
   slider: {fileID: 8373029965677664190}
   sliderString: Master Volume
+  savedValue: Master
   stringText: {fileID: 1679643855812137670}
 --- !u!1 &2958663487959920499
 GameObject:
@@ -9932,6 +9936,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AudioSlider
   slider: {fileID: 7457593862059200268}
   sliderString: Sound Effects Volume
+  savedValue: Sound Effects
   stringText: {fileID: 1438437349557325028}
 --- !u!1 &6713721895831394453
 GameObject:

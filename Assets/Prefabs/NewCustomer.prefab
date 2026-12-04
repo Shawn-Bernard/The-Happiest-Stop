@@ -324,7 +324,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1146616658778658023
 RectTransform:
   m_ObjectHideFlags: 0
@@ -502,6 +502,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CustomerDialogue
   sanityEvent: {fileID: 11400000, guid: d16f777e823d1f148aac6e6c7caff491, type: 2}
   dialogueText: {fileID: 4462656132480379070}
+  highSanity:
+  - What a wonderful night
+  - Glad to see a friendly smile
+  lowSanity:
+  - Are you alright?
+  - You know a positive attitude would make this go by faster
+  lowerSanity:
+  - You know a smile wouldn't hurt right
+  - You seem a bit off...
+  dialogueSpeed: 0.1
+  speakChance: 30
+  minCooldown: 1
+  maxCooldown: 3
 --- !u!1001 &267474851454013871
 PrefabInstance:
   m_ObjectHideFlags: 0
