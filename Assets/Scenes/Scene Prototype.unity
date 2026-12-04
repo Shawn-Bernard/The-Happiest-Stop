@@ -32323,7 +32323,7 @@ MonoBehaviour:
   taskName: Restock Candy Shelf
   steps:
   - Pick up candy restock box 0/1
-  - now restock candy shelf with the box
+  - Now restock candy shelf with the box
   onTaskStarted:
     m_PersistentCalls:
       m_Calls:
@@ -46565,7 +46565,7 @@ MonoBehaviour:
   taskName: Restock Toilet Products Shelf
   steps:
   - Pick up toliet products restock box 0/1
-  - now restock toliet products shelf with the box
+  - Now restock toliet products shelf with the box
   onTaskStarted:
     m_PersistentCalls:
       m_Calls:
@@ -49489,7 +49489,7 @@ MonoBehaviour:
   taskName: Restock Snack Shelf
   steps:
   - Pick up snack restock box 0/1
-  - now restock shelf with the box
+  - Now restock shelf with the box
   onTaskStarted:
     m_PersistentCalls:
       m_Calls:
@@ -59346,7 +59346,7 @@ MonoBehaviour:
   taskName: Restock Water Shelf
   steps:
   - Pick up drinks restock box 0/1
-  - now restock water shelf with the box
+  - Now restock water shelf with the box
   onTaskStarted:
     m_PersistentCalls:
       m_Calls:
@@ -62457,7 +62457,7 @@ MonoBehaviour:
   taskName: Restock Fridge
   steps:
   - Pick up drinks restock box 0/1
-  - now restock fridge  with the box
+  - Now restock fridge with the box
   onTaskStarted:
     m_PersistentCalls:
       m_Calls: []

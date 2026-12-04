@@ -39,6 +39,9 @@ public class TaskSlot : MonoBehaviour
 
     public void SetStepText(string taskStep)
     {
+        // Makes the first letter/char capped + the rest if the string is added
+        taskStep = char.ToUpper(taskStep[0]) + taskStep.Substring(1);
+
         taskStepText.SetText(taskStep);
     }
 
