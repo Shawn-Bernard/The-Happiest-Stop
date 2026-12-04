@@ -2452,11 +2452,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &220072005 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: f6034180677a707479a988f7f3513ee9, type: 3}
-  m_PrefabInstance: {fileID: 1829648272}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &226825914
 GameObject:
   m_ObjectHideFlags: 0
@@ -7666,7 +7661,6 @@ GameObject:
   - component: {fileID: 808507431}
   - component: {fileID: 808507429}
   - component: {fileID: 808507430}
-  - component: {fileID: 808507435}
   m_Layer: 6
   m_Name: Cleaning products
   m_TagString: Untagged
@@ -7823,6 +7817,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &808507435
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 811319250}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
+  lowSanityMaterial: {fileID: 2100000, guid: 99cecb4321860fd48a64dee9840138d1, type: 2}
+  highSanityMaterial: {fileID: 2100000, guid: bc15b5e1426d29c438c586ccafd52fa0, type: 2}
+  player: {fileID: 0}
+  sanityManager: {fileID: 0}
+  renderer: {fileID: 0}
 --- !u!1 &811319250
 GameObject:
   m_ObjectHideFlags: 0
@@ -7833,6 +7844,7 @@ GameObject:
   m_Component:
   - component: {fileID: 811319251}
   - component: {fileID: 811319252}
+  - component: {fileID: 808507435}
   m_Layer: 0
   m_Name: Audio Source (1)
   m_TagString: Untagged
@@ -7857,8 +7869,6 @@ Transform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!82 &811319252
 AudioSource:
---- !u!114 &808507435
-MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -7868,20 +7878,20 @@ MonoBehaviour:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 4918442348068937055, guid: 72409f5fa4620aa44b371476862b5dac, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 8609b895316a3874991f3b321576ad0e, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 1
-  m_Volume: 0.35
-  m_Pitch: 0.8258866
-  Loop: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
   Priority: 128
   DopplerLevel: 1
-  MinDistance: 18
-  MaxDistance: 30
+  MinDistance: 1
+  MaxDistance: 500
   Pan2D: 0
-  rolloffMode: 0
+  rolloffMode: 2
   BypassEffects: 0
   BypassListenerEffects: 0
   BypassReverbZones: 0
@@ -7890,7 +7900,7 @@ MonoBehaviour:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 1
+      value: 1e-45
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -7898,8 +7908,125 @@ MonoBehaviour:
       inWeight: 0.33333334
       outWeight: 0.33333334
     - serializedVersion: 3
-      time: 1
-      value: 0
+      time: 0.1
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.2
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.4
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.8
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1.6
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 3.2
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 6.4
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 12.8
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 25.6
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 51.2
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 102.4
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 204.8
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 409.6
+      value: 1e-45
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 500
+      value: 1e-45
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -7929,7 +8056,7 @@ MonoBehaviour:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0.2777778
+      value: 0
       inSlope: 0
       outSlope: 0
       tangentMode: 0
@@ -7954,17 +8081,6 @@ MonoBehaviour:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  m_GameObject: {fileID: 808507428}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 99cecb4321860fd48a64dee9840138d1, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: bc15b5e1426d29c438c586ccafd52fa0, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  renderer: {fileID: 0}
 --- !u!1 &815141739
 GameObject:
   m_ObjectHideFlags: 0
@@ -18689,10 +18805,7 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f6034180677a707479a988f7f3513ee9, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1829648276}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: f6034180677a707479a988f7f3513ee9, type: 3}
 --- !u!4 &1829648273 stripped
 Transform:
@@ -18701,8 +18814,6 @@ Transform:
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &1832814971
 GameObject:
---- !u!114 &1829648276
-MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -18830,17 +18941,6 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
-  m_GameObject: {fileID: 220072005}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: d24a2c2acbafc794a95bc163b2da89bc, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 3138bbe4accc55842942d3d410e9662d, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  renderer: {fileID: 0}
 --- !u!1 &1842970386
 GameObject:
   m_ObjectHideFlags: 0
@@ -20883,7 +20983,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2003151432}
-  - component: {fileID: 2003151431}
+  - component: {fileID: 2003151433}
   m_Layer: 0
   m_Name: Outside Sounds
   m_TagString: Untagged
@@ -20891,36 +20991,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2003151431
---- !u!1 &1990593475 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4065652952464473885, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
-  m_PrefabInstance: {fileID: 7571001684108472789}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &1990593480
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2003151430}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1d22e60ec2cbb8d42840b32f54840beb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SoundGroup
-  usingVolume: 1
-  volume: 0.35
-  usingDistance: 0
-  minDistance: 0
-  maxDistance: 0
-  usingClipPool: 1
-  clipPool:
-  - {fileID: 8300000, guid: 8609b895316a3874991f3b321576ad0e, type: 3}
-  sources: []
-  useRandomPitch: 1
-  maxPitch: 1.2
-  minPitch: 0.5
 --- !u!4 &2003151432
 Transform:
   m_ObjectHideFlags: 0
@@ -20939,17 +21009,30 @@ Transform:
   - {fileID: 1851441116}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_GameObject: {fileID: 1990593475}
+--- !u!114 &2003151433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2003151430}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
+  m_Script: {fileID: 11500000, guid: 1d22e60ec2cbb8d42840b32f54840beb, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 0b70fc826a50f2d4a999c4a2cf12ba90, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: e780ad1aebffbfc47b6ee9fcb994694a, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  renderer: {fileID: 0}
+  m_EditorClassIdentifier: Assembly-CSharp::SoundGroup
+  usingVolume: 1
+  volume: 0.7
+  usingDistance: 1
+  minDistance: 18
+  maxDistance: 30
+  usingClipPool: 0
+  clipPool:
+  - {fileID: 8300000, guid: 8609b895316a3874991f3b321576ad0e, type: 3}
+  sources: []
+  useRandomPitch: 1
+  maxPitch: 1
+  minPitch: 0.7
 --- !u!1 &2014056446
 GameObject:
   m_ObjectHideFlags: 0
@@ -23211,9 +23294,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2025884539057459580, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 743255691}
-    - targetCorrespondingSourceObject: {fileID: 4065652952464473885, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1990593480}
     - targetCorrespondingSourceObject: {fileID: 306587452243996338, guid: d1f51cb60e8dd1e41976f6193dc0d22d, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1681749496}
