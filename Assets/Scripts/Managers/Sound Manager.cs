@@ -8,6 +8,7 @@ public class SoundManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        LoadVolume();
     }
 
     private void SetMixerVolume(string soundString, float volume) // Converts volume into decibles
@@ -26,6 +27,9 @@ public class SoundManager : MonoBehaviour
         }
 
         masterMixer.SetFloat(soundString, decibels);
+
+        PlayerPrefs.SetFloat(soundString, volume);
+        PlayerPrefs.Save();
     }
 
     public void SetMasterVolume(float volume)
@@ -39,6 +43,13 @@ public class SoundManager : MonoBehaviour
     public void SetSoundEffectsVolume(float volume)
     {
         SetMixerVolume("Sound Effects", volume);
+    }
+
+    public void LoadVolume()
+    {
+        SetMasterVolume(PlayerPrefs.GetFloat("Master", 1f));
+        SetMusicVolume(PlayerPrefs.GetFloat("Music", 1f));
+        SetSoundEffectsVolume(PlayerPrefs.GetFloat("Sound Effects", 1f));
     }
 
 }
