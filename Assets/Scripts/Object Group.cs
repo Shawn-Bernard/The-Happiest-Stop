@@ -14,7 +14,17 @@ public class ObjectGroup : MonoBehaviour
 
         foreach (Transform child in transform)
         {
-            objectGroup.Add(child.gameObject);
+            if (child.childCount > 0) // Used to get rows for the shelfs 
+            {
+                foreach (Transform grandChild in child)
+                {
+                    objectGroup.Add(grandChild.gameObject);
+                }
+            }
+            else // if a product is alone with no children then grab it
+            {
+                objectGroup.Add(child.gameObject);
+            }
         }
     }
 
