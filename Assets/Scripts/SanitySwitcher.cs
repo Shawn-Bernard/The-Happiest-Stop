@@ -13,11 +13,11 @@ public class SanitySwitcher : MonoBehaviour
     public GameObject player;
     public SanityManager sanityManager;
 
-    public MeshRenderer renderer;
+    public MeshRenderer objectRenderer;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        renderer = gameObject.GetComponent<MeshRenderer>();
+        objectRenderer = gameObject.GetComponent<MeshRenderer>();
         lowSanity += SwitchToLow;
         highSanity += SwitchToHigh;
         player = GameObject.FindGameObjectWithTag("Player");
@@ -30,11 +30,13 @@ public class SanitySwitcher : MonoBehaviour
 
     public void SwitchToHigh()
     {
-        renderer.material = highSanityMaterial;
+        if (objectRenderer == null) return;
+        objectRenderer.material = highSanityMaterial;
     }
     public void SwitchToLow()
     {
-        renderer.material = lowSanityMaterial;
+        if (objectRenderer == null) return;
+        objectRenderer.material = lowSanityMaterial;
     }
     // Update is called once per frame
     void Update()
