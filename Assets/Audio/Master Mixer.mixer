@@ -74,6 +74,7 @@ AudioMixerController:
     - fad133c002587c94c845248e06ddb6f5
     - d716c0c49205fb24cb14bb7f68f2c49b
     - 65afca1b5bc51154fbc191ce9e26c7ad
+    - c56d4a6ed1c765342a720fac9abec00e
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -121,8 +122,56 @@ AudioMixerSnapshotController:
   m_Name: Snapshot
   m_AudioMixer: {fileID: 24100000}
   m_SnapshotID: 864ed165a15810e4ead971995fd0d046
-  m_FloatValues: {}
+  m_FloatValues:
+    a19c041083deb384b83683a76108b90d: 8.2
   m_TransitionOverrides: {}
+--- !u!244 &1209614075212105267
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: d8f53b1bc93e24c4482bd7608119c3fd
+  m_EffectName: Attenuation
+  m_MixLevel: bf14aa3e6c44ef14987b62ad9988efcd
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!244 &2423696946227635997
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 1f709c5053eefe24990202a08fd46994
+  m_EffectName: Send
+  m_MixLevel: c57182285b23a594890952e59d6291a6
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
+--- !u!243 &2931873309256386117
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Restocking SFX
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: c56d4a6ed1c765342a720fac9abec00e
+  m_Children: []
+  m_Volume: a19c041083deb384b83683a76108b90d
+  m_Pitch: 6ed7f68475582814eb38da9fbaeee0cf
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: 1209614075212105267}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!243 &4918442348068937055
 AudioMixerGroupController:
   m_ObjectHideFlags: 0
@@ -132,7 +181,8 @@ AudioMixerGroupController:
   m_Name: Sound Effects
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 65afca1b5bc51154fbc191ce9e26c7ad
-  m_Children: []
+  m_Children:
+  - {fileID: 2931873309256386117}
   m_Volume: c189ddd5a3606ad4a8414c6bb36dbad6
   m_Pitch: 228ea83e9bc90f5429f9d6e1bda720d2
   m_Send: 00000000000000000000000000000000

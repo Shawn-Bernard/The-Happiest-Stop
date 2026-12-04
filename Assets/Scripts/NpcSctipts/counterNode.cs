@@ -7,6 +7,8 @@ public class counterNode : MonoBehaviour
     private UnityAction addCustomerTask;
     public TaskManager taskManager;
     [SerializeField] private TasksEvent tasksEvent;
+    [SerializeField] private AudioSource registerSource;
+    [SerializeField] private AudioClip checkoutClip;
     private GameObject customer;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,6 +28,7 @@ public class counterNode : MonoBehaviour
                     Task task = other.gameObject.GetComponentInChildren<Task>();
                     tasksEvent.AddTask(task);
                     customerAi.SetCanMove(false);
+                    task.OnTaskCompleted.AddListener(PlaySound);
                     //taskManager.AddTask(task);
                 }
                 /*
@@ -46,6 +49,12 @@ public class counterNode : MonoBehaviour
     {
         Debug.Log("Called get task");
         taskManager.AddTask(customer.GetComponent<Task>());
+    }
+
+    public void PlaySound(Task task)
+    {
+        registerSource.PlayOneShot(checkoutClip);
+        task.OnTaskCompleted.RemoveListener(PlaySound);
     }
 
     // Update is called once per frame
