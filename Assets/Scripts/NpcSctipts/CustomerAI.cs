@@ -32,13 +32,11 @@ public class CustomerAI : MonoBehaviour
     [SerializeField] private UnityEvent onMonsterState;
     public bool fallowing;
     public GameObject killArea;
-    public SkinnedMeshRenderer body;
-    public Mesh originalBody;
-    public Material originalTexture;
-    public Mesh monsterBody;
-    public Material monsterTexture;
+
     int isMovingHash = Animator.StringToHash("isMoving");
     public Animator animator;
+    public GameObject originalBody;
+    public GameObject mosnterBody;
     public state currentState { get; private set; }
     public state previousState {  get; private set; }
     public enum state
@@ -55,8 +53,8 @@ public class CustomerAI : MonoBehaviour
     void Start()
     {
         animator = GetComponentInChildren<Animator>();
-        originalBody = body.sharedMesh;
-        originalTexture = body.sharedMaterial;
+        originalBody.SetActive(true);
+        mosnterBody.SetActive(false);
         turnToMonster += TurnIntoMonster;
         returnToNormal += ReturnToNormal;
         killArea.SetActive(false);
@@ -124,16 +122,16 @@ public class CustomerAI : MonoBehaviour
     {
         audioSource.clip = monsterWalkingSound;
         onMonsterState?.Invoke();
-        body.sharedMaterial = monsterTexture;
-        body.sharedMesh = monsterBody;
+        mosnterBody.SetActive(true);
+        originalBody.SetActive(false);
         Setstate(state.fallowPlayer);
     }
     public void ReturnToNormal()
     {
         if(currentState == state.fallowPlayer)
         {
-            body.sharedMaterial = originalTexture;
-            body.sharedMesh = originalBody;
+            mosnterBody.SetActive(false);
+            originalBody.SetActive(true);
             audioSource.clip = walkSound;
             Setstate(previousState);
             fallowing = false;
