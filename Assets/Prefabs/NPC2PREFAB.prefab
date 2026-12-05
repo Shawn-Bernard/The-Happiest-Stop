@@ -624,9 +624,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1916329177003207400}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: humanAnimator
+      value: 
+      objectReference: {fileID: 6982793714948796437}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: monsterTexture
       value: 
       objectReference: {fileID: 2100000, guid: df2821a50c3d0be4996ac76fec6db08f, type: 2}
+    - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
+      propertyPath: monsterAnimator
+      value: 
+      objectReference: {fileID: 6972388972150130710}
     - target: {fileID: 9021737065909645727, guid: a78746483d3057b4cbdd9e2786671d91, type: 3}
       propertyPath: originalTexture
       value: 

@@ -34,7 +34,8 @@ public class CustomerAI : MonoBehaviour
     public GameObject killArea;
 
     int isMovingHash = Animator.StringToHash("isMoving");
-    public Animator animator;
+    public Animator humanAnimator;
+    public Animator monsterAnimator;
     public GameObject originalBody;
     public GameObject mosnterBody;
     public state currentState { get; private set; }
@@ -52,7 +53,6 @@ public class CustomerAI : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        animator = GetComponentInChildren<Animator>();
         originalBody.SetActive(true);
         mosnterBody.SetActive(false);
         turnToMonster += TurnIntoMonster;
@@ -189,13 +189,13 @@ public class CustomerAI : MonoBehaviour
         if (agent.velocity.sqrMagnitude > 0.1f)
         {
             if (isMoving) return;
-            animator.SetBool(isMovingHash, true);
+            humanAnimator?.SetBool(isMovingHash, true);
             isMoving = true;
         }
         else
         {
             if (!isMoving) return;
-            animator.SetBool(isMovingHash, false);
+            humanAnimator?.SetBool(isMovingHash, false);
             isMoving = false;
         }
     }
