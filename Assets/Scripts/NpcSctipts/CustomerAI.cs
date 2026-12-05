@@ -97,6 +97,7 @@ public class CustomerAI : MonoBehaviour
                 }
             case state.waitAtCounter:
                 {
+                    sanityDrainAnnoyingAura.SetActive(true);
                     agent.SetDestination(master.counterNode.transform.position); break;
                 }
             case state.exitStore:
