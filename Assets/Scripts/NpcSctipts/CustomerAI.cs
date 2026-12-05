@@ -121,6 +121,7 @@ public class CustomerAI : MonoBehaviour
     }
     public void TurnIntoMonster()
     {
+        isMoving = false;
         audioSource.clip = monsterWalkingSound;
         onMonsterState?.Invoke();
         mosnterBody.SetActive(true);
@@ -129,7 +130,8 @@ public class CustomerAI : MonoBehaviour
     }
     public void ReturnToNormal()
     {
-        if(currentState == state.fallowPlayer)
+        isMoving = false;
+        if (currentState == state.fallowPlayer)
         {
             mosnterBody.SetActive(false);
             originalBody.SetActive(true);
