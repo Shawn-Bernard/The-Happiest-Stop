@@ -12302,13 +12302,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 316792328}
-  - component: {fileID: 316792334}
-  - component: {fileID: 316792333}
   - component: {fileID: 316792332}
   - component: {fileID: 316792331}
   - component: {fileID: 316792330}
-  - component: {fileID: 316792329}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (14)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -12330,23 +12327,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 436322933}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &316792329
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 316792327}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 3f8c50d8e2e1bfb4eba84aa3c027216b, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 4f859770ab733c244b2457da1ec53636, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!65 &316792330
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12425,54 +12405,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 316792327}
   m_Mesh: {fileID: -6084981591894601816, guid: 8810fb4651c6b6c4d880407723bd3c09, type: 3}
---- !u!54 &316792333
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 316792327}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &316792334
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 316792327}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &318472072
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21535,13 +21467,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 557060822}
-  - component: {fileID: 557060828}
-  - component: {fileID: 557060827}
   - component: {fileID: 557060826}
   - component: {fileID: 557060825}
   - component: {fileID: 557060824}
-  - component: {fileID: 557060823}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (15)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -21563,23 +21492,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1192282980}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &557060823
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 557060821}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: ccb47a7b64c018843872aeb5a38dbacc, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 3cfa188520545604ba9f6109ca42b94d, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &557060824
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -21659,54 +21571,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 557060821}
   m_Mesh: {fileID: 1855923187887352656, guid: 1fd4e161c09f062479a8f637ba52b8fb, type: 3}
---- !u!54 &557060827
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 557060821}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &557060828
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 557060821}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1 &561511835
 GameObject:
   m_ObjectHideFlags: 0
@@ -22171,13 +22035,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 577611222}
-  - component: {fileID: 577611228}
-  - component: {fileID: 577611227}
   - component: {fileID: 577611226}
   - component: {fileID: 577611225}
   - component: {fileID: 577611224}
-  - component: {fileID: 577611223}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (12)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22199,23 +22060,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 534299752}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &577611223
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 577611221}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 8f020fb108bbe074c8d1e15135e2ad10, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 7ad3e101d951ee740a6f2d1670eb41b5, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &577611224
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -22295,54 +22139,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 577611221}
   m_Mesh: {fileID: 4999675957740653115, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
---- !u!54 &577611227
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 577611221}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &577611228
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 577611221}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &579650611
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -22825,13 +22621,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 592357880}
-  - component: {fileID: 592357886}
-  - component: {fileID: 592357885}
   - component: {fileID: 592357884}
   - component: {fileID: 592357883}
   - component: {fileID: 592357882}
-  - component: {fileID: 592357881}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (11)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22853,23 +22646,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 77362691}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &592357881
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 592357879}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 8f020fb108bbe074c8d1e15135e2ad10, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 7ad3e101d951ee740a6f2d1670eb41b5, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &592357882
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -22949,54 +22725,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 592357879}
   m_Mesh: {fileID: 4999675957740653115, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
---- !u!54 &592357885
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 592357879}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &592357886
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 592357879}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &594759068
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -37174,13 +36902,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 958270906}
-  - component: {fileID: 958270912}
-  - component: {fileID: 958270911}
   - component: {fileID: 958270910}
   - component: {fileID: 958270909}
   - component: {fileID: 958270908}
-  - component: {fileID: 958270907}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (16)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -37202,23 +36927,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 208926030}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &958270907
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958270905}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: d24a2c2acbafc794a95bc163b2da89bc, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 3138bbe4accc55842942d3d410e9662d, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &958270908
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -37298,54 +37006,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 958270905}
   m_Mesh: {fileID: 9174682556520572080, guid: f6034180677a707479a988f7f3513ee9, type: 3}
---- !u!54 &958270911
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958270905}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &958270912
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 958270905}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &960472329
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -41206,7 +40866,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1746307957}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1029484217
 PrefabInstance:
@@ -42350,13 +42010,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1061378688}
-  - component: {fileID: 1061378694}
-  - component: {fileID: 1061378693}
   - component: {fileID: 1061378692}
   - component: {fileID: 1061378691}
   - component: {fileID: 1061378690}
-  - component: {fileID: 1061378689}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (10)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -42378,23 +42035,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 515369757}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &1061378689
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1061378687}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 8f020fb108bbe074c8d1e15135e2ad10, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 7ad3e101d951ee740a6f2d1670eb41b5, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &1061378690
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -42474,54 +42114,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1061378687}
   m_Mesh: {fileID: 4999675957740653115, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
---- !u!54 &1061378693
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1061378687}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &1061378694
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1061378687}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &1065202573
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -46758,13 +46350,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1147643142}
-  - component: {fileID: 1147643148}
-  - component: {fileID: 1147643147}
   - component: {fileID: 1147643146}
   - component: {fileID: 1147643145}
   - component: {fileID: 1147643144}
-  - component: {fileID: 1147643143}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (17)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46786,23 +46375,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1333497193}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &1147643143
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1147643141}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: d24a2c2acbafc794a95bc163b2da89bc, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 3138bbe4accc55842942d3d410e9662d, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &1147643144
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -46882,54 +46454,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1147643141}
   m_Mesh: {fileID: 9174682556520572080, guid: f6034180677a707479a988f7f3513ee9, type: 3}
---- !u!54 &1147643147
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1147643141}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &1147643148
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1147643141}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &1149300413
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -66450,7 +65974,6 @@ Transform:
   - {fileID: 1192282980}
   - {fileID: 208926030}
   - {fileID: 1333497193}
-  - {fileID: 1029184470}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1752808978
@@ -69128,13 +68651,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1809260244}
-  - component: {fileID: 1809260250}
-  - component: {fileID: 1809260249}
   - component: {fileID: 1809260248}
   - component: {fileID: 1809260247}
   - component: {fileID: 1809260246}
-  - component: {fileID: 1809260245}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (13)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -69156,23 +68676,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1742035972}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1809260245
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1809260243}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: cfa817673da98684587482fb1f817b3c, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: b54acd23b85a03940bd204564a80d8f6, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &1809260246
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -69252,54 +68755,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1809260243}
   m_Mesh: {fileID: 1075712615322793136, guid: c65d3f520bf8f164a9d26da0f9908a59, type: 3}
---- !u!54 &1809260249
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1809260243}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &1809260250
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1809260243}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1 &1809260440 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
@@ -69364,7 +68819,7 @@ MonoBehaviour:
   usingGroup: 1
   groupedItems: {fileID: 1746307957}
   useSpawnChance: 1
-  itemSpawnChance: 25
+  itemSpawnChance: 55
   inventoryEvent: {fileID: 11400000, guid: 96511ec8268fd904899f26702dce4dcf, type: 2}
   activeRequiredItems: []
   itemCount: 0
@@ -70141,13 +69596,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1823603395}
-  - component: {fileID: 1823603401}
-  - component: {fileID: 1823603400}
   - component: {fileID: 1823603399}
   - component: {fileID: 1823603398}
   - component: {fileID: 1823603397}
-  - component: {fileID: 1823603396}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: Trash (9)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -70169,23 +69621,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1726016757}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 90}
---- !u!114 &1823603396
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1823603394}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fa395d89490dd394d8045d5aabf5a7ab, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SanitySwitcher
-  lowSanityMaterial: {fileID: 2100000, guid: 8f020fb108bbe074c8d1e15135e2ad10, type: 2}
-  highSanityMaterial: {fileID: 2100000, guid: 7ad3e101d951ee740a6f2d1670eb41b5, type: 2}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  objectRenderer: {fileID: 0}
 --- !u!64 &1823603397
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -70265,54 +69700,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1823603394}
   m_Mesh: {fileID: 4999675957740653115, guid: 18ffff46bf4073a47871b65ce6aa3cc6, type: 3}
---- !u!54 &1823603400
-Rigidbody:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1823603394}
-  serializedVersion: 5
-  m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
-  m_CenterOfMass: {x: 0, y: 0, z: 0}
-  m_InertiaTensor: {x: 1, y: 1, z: 1}
-  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ImplicitCom: 1
-  m_ImplicitTensor: 1
-  m_UseGravity: 1
-  m_IsKinematic: 0
-  m_Interpolate: 0
-  m_Constraints: 0
-  m_CollisionDetection: 0
---- !u!114 &1823603401
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1823603394}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7d1d3ef59ff99794d9cf27f412f3f643, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Item
-  activeOnAwake: 0
-  onInteract:
-    m_PersistentCalls:
-      m_Calls: []
-  canInteract: 0
-  interactableName: Clean trash
-  pickUpSound: {fileID: 8300000, guid: 2aa537050697ba94c9e6acaf017c74af, type: 3}
-  dropSound: {fileID: 8300000, guid: dfba0df8ba84cda42b8e04d940c00ee8, type: 3}
-  resetOnRemove: 0
 --- !u!1001 &1824733688
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -84067,3 +83454,4 @@ SceneRoots:
   - {fileID: 1560694825}
   - {fileID: 1752808981}
   - {fileID: 1305742132}
+  - {fileID: 1029184470}
