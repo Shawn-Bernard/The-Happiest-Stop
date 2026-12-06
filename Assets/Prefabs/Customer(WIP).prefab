@@ -403,6 +403,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 59d85bbe592a3b04cb2c3afd4232f3ad, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  audioSource: {fileID: 0}
+  walkSound: {fileID: 0}
+  monsterWalkingSound: {fileID: 0}
+  agent: {fileID: 3981559212240965211}
+  moveSpeed: 0
+  normalSpeed: 0
+  monsterSpeed: 0
+  sanityDrainAura: {fileID: 0}
+  sanityDrainAnnoyingAura: {fileID: 5998884908819915375}
+  player: {fileID: 0}
+  sanityManager: {fileID: 0}
+  master: {fileID: 0}
   onMonsterState:
     m_PersistentCalls:
       m_Calls:
@@ -430,11 +442,24 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  agent: {fileID: 3981559212240965211}
-  sanityDrainAura: {fileID: 0}
-  sanityDrainAnnoyingAura: {fileID: 5998884908819915375}
-  player: {fileID: 0}
-  sanityManager: {fileID: 0}
-  master: {fileID: 0}
+  onNormalState:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: CustomerDialogue, Assembly-CSharp
+        m_MethodName: StartDialogueLoop
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   fallowing: 0
   killArea: {fileID: 1903660108836892134}
+  humanAnimator: {fileID: 0}
+  monsterAnimator: {fileID: 0}
+  originalBody: {fileID: 0}
+  mosnterBody: {fileID: 0}

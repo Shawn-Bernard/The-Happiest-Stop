@@ -8,6 +8,10 @@ public class CustomerDialogue : MonoBehaviour
 {
     [SerializeField] SanityEvent sanityEvent;
     [SerializeField] TextMeshPro dialogueText;
+    [Header("Dialogue Related")]
+    [SerializeField] private int totalDialogue; // How much they will talk 
+    [SerializeField] private bool useRandomTotal;
+    [SerializeField] private int maxRandomDialogue;
     [SerializeField] string[] highSanity;
     [SerializeField] string[] lowSanity;
     [SerializeField] string[] lowerSanity;
@@ -17,6 +21,8 @@ public class CustomerDialogue : MonoBehaviour
     private bool isSpeaking;
     [Range(.1f,.5f)]
     [SerializeField] private float dialogueSpeed;
+    [Range(.5f, 2f)]
+    [SerializeField] private float dialogueShownTime; // when the full dialogue is done, it'll wait before hiding again
     [Range(0, 100)]
     [SerializeField] private float speakChance;
     [Range(1,3)]
@@ -29,6 +35,7 @@ public class CustomerDialogue : MonoBehaviour
         dialoguePool = new List<string>();
         dialogueText = GetComponent<TextMeshPro>();
         dialogueText.text = "";
+        if (useRandomTotal) totalDialogue = Random.Range(0, maxRandomDialogue + 1);
     }
 
     // Update is called once per frame
@@ -56,6 +63,8 @@ public class CustomerDialogue : MonoBehaviour
 
     public void StartDialogueLoop()
     {
+        isSpeaking = false;
+        dialogueText.text = "";
         StopAllCoroutines();
         StartCoroutine(TrySpeak());
     }
@@ -67,6 +76,8 @@ public class CustomerDialogue : MonoBehaviour
             if (Random.Range(0f, 100f) <= speakChance && dialoguePool.Count > 0)
             {
                 yield return StartCoroutine(SpeakDialogue());
+                totalDialogue--;
+                if (totalDialogue <= 0) StopAllCoroutines();
             }
         }
     }
@@ -82,7 +93,7 @@ public class CustomerDialogue : MonoBehaviour
             yield return new WaitForSeconds(dialogueSpeed);
         }
 
-        yield return new WaitForSeconds(2);
+        yield return new WaitForSeconds(dialogueShownTime);
         dialogueText.text = "";
     }
 

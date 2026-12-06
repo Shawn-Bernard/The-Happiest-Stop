@@ -30,6 +30,7 @@ public class CustomerAI : MonoBehaviour
     private UnityAction turnToMonster;
     private UnityAction returnToNormal;
     [SerializeField] private UnityEvent onMonsterState;
+    [SerializeField] private UnityEvent onNormalState;
     public bool fallowing;
     public GameObject killArea;
 
@@ -133,6 +134,7 @@ public class CustomerAI : MonoBehaviour
         isMoving = false;
         if (currentState == state.fallowPlayer)
         {
+            onNormalState?.Invoke();
             mosnterBody.SetActive(false);
             originalBody.SetActive(true);
             audioSource.clip = walkSound;
