@@ -36,6 +36,8 @@ public class CustomerDialogue : MonoBehaviour
         dialogueText = GetComponent<TextMeshPro>();
         dialogueText.text = "";
         if (useRandomTotal) totalDialogue = Random.Range(0, maxRandomDialogue + 1);
+
+        StartDialogueLoop();
     }
 
     // Update is called once per frame
@@ -63,6 +65,8 @@ public class CustomerDialogue : MonoBehaviour
 
     public void StartDialogueLoop()
     {
+        if (totalDialogue == 0) return;
+        Debug.Log("Started dialogue");
         isSpeaking = false;
         dialogueText.text = "";
         StopAllCoroutines();
@@ -103,7 +107,6 @@ public class CustomerDialogue : MonoBehaviour
         sanityEvent.onLowSanity += LowSanityDialogue;
         sanityEvent.onLowerSanity += LowerSanityDialogue;
         sanityEvent.onLowestSanity += LowestSanityDialogue;
-        StartDialogueLoop();
     }
 
     private void OnDisable()
