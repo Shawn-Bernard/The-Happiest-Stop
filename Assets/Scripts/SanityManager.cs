@@ -66,6 +66,10 @@ public class SanityManager : MonoBehaviour
         {
             currentSanity = maxSanity;
         }
+        if (currentSanity < 0)
+        {
+            currentSanity = 0;
+        }
     }
     public void ResetSanityDrain()
     {

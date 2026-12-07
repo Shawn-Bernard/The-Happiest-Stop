@@ -60,7 +60,7 @@ MonoBehaviour:
   onStepChange:
     m_PersistentCalls:
       m_Calls: []
-  sanityGiven: 0
+  sanityGiven: -15
   currentStep: 
 --- !u!1 &3711519783474752782
 GameObject:

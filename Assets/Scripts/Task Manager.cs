@@ -147,8 +147,11 @@ public class TaskManager : MonoBehaviour
             return "";
         if (activeTasks[taskIndex].SanityGiven == 0)
             return "";
-
-        return $"+{activeTasks[taskIndex].SanityGiven} Sanity";
+        if (activeTasks[taskIndex].SanityGiven > 0)
+        {
+            return $"+{activeTasks[taskIndex].SanityGiven} Sanity";
+        }
+        else return $"{activeTasks[taskIndex].SanityGiven} Sanity";
     }
 
     public void UpdateTaskStep(Task task)
